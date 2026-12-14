@@ -1,0 +1,11 @@
+.vscode/
+**/build*/
+**/dist*/
+**/nbproject*/private/
+*.o
+*.elf
+*.hex
+*.map
+*.d
+*.p1
+*.i
